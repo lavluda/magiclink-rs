@@ -1,6 +1,6 @@
 <?php
 
-// Records links that the PHP package makes: php tests/php/generate.php > tests/fixtures/php_links.json
+// Records links that the PHP package makes: php tests/php/generate.php > tests/fixtures/php_links_<version>.json
 
 use App\Actions\Invite;
 use App\Actions\WelcomeLogin;

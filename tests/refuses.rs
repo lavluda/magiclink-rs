@@ -2,10 +2,11 @@
 
 mod common;
 
-use common::{KEY, NOW, php_link};
+use common::{KEY, LATEST, NOW, php_link};
 use magiclink::php::{Key, Object, Value};
 use magiclink::{
-    Action, AppKey, Envelope, Error, File, Link, LinkToken, Login, Refused, Response, UserId,
+    Action, AppKey, Envelope, Error, File, Guess, Link, LinkToken, Login, MAX_ATTEMPTS, Refused,
+    Response, UserId,
 };
 use serde_json::json;
 
@@ -15,6 +16,10 @@ fn key() -> AppKey {
 
 fn text(text: &str) -> Action {
     Action::Respond(Response::Text(text.into()))
+}
+
+fn guess(code: &str, attempt: u32) -> Option<Guess<'_>> {
+    Some(Guess { code, attempt })
 }
 
 fn link() -> Link {
@@ -44,7 +49,7 @@ fn keys_must_have_content() {
 
 #[test]
 fn a_changed_envelope_is_refused() {
-    let action = php_link("login").action;
+    let action = php_link(LATEST, "login").action;
     let bad = |text: &str| assert_eq!(Action::open(text, &key()).unwrap_err(), Error::BadSignature);
 
     bad(&action.replacen("LoginAction", "ResponseAction", 1));
@@ -162,7 +167,7 @@ fn malformed_php_with_a_good_signature_is_refused() {
 /// Cut and change a real action at each place, then sign it, so that the parser sees it.
 #[test]
 fn damaged_php_never_panics() {
-    let sealed = php_link("custom").action;
+    let sealed = php_link(LATEST, "custom").action;
     let envelope = Envelope::open(&sealed, &key()).unwrap();
     for (index, character) in envelope.value().char_indices() {
         let (before, after) = envelope.value().split_at(index);
@@ -281,7 +286,21 @@ fn tokens_are_checked() {
             Err(Refused::WrongToken)
         );
     }
-    for bad in ["", ":", "%3A", "id", "id:", ":secret", "id::secret", "🎉"] {
+    for bad in [
+        "",
+        ":",
+        "%3A",
+        "id",
+        "id:",
+        ":secret",
+        "id::secret",
+        "🎉",
+        "id:secret",
+        "%:x",
+        &format!("{}:{secret}", "a".repeat(36)),
+        &format!("{}ü:{secret}", &id[..34]),
+        &format!("{id}\n:{secret}"),
+    ] {
         assert!(LinkToken::parse(bad).is_none(), "{bad}");
     }
 
@@ -290,7 +309,7 @@ fn tokens_are_checked() {
         ..link.clone()
     };
     assert_eq!(
-        empty.check(&token("a:b"), None, NOW),
+        empty.check(&token(&link.full_token()), None, NOW),
         Err(Refused::WrongToken)
     );
 }
@@ -331,10 +350,22 @@ fn access_codes_are_checked() {
         Err(Refused::AccessCodeRequired)
     );
     assert_eq!(
-        link.check(&token, Some("grösse"), NOW),
+        link.check(&token, guess("grösse", 1), NOW),
         Err(Refused::WrongAccessCode)
     );
-    assert_eq!(link.check(&token, Some("größe"), NOW), Ok(()));
+    assert_eq!(link.check(&token, guess("größe", 1), NOW), Ok(()));
+
+    // Even the right code is refused after too many attempts.
+    for (attempt, expected) in [
+        (MAX_ATTEMPTS, Ok(())),
+        (MAX_ATTEMPTS + 1, Err(Refused::TooManyAttempts)),
+        (u32::MAX, Err(Refused::TooManyAttempts)),
+    ] {
+        assert_eq!(link.check(&token, guess("größe", attempt), NOW), expected);
+    }
+    // A wrong token never asks for a code, so it cannot use up attempts.
+    let wrong = LinkToken::parse(&format!("{}:x", link.id)).unwrap();
+    assert_eq!(link.check(&wrong, None, NOW), Err(Refused::WrongToken));
 
     for hash in [
         "",
@@ -343,7 +374,7 @@ fn access_codes_are_checked() {
         &"ü".repeat(30),
     ] {
         link.access_code = Some(hash.to_owned());
-        let refused = link.check(&token, Some("größe"), NOW);
+        let refused = link.check(&token, guess("größe", 1), NOW);
         assert_eq!(refused, Err(Refused::UnsupportedAccessCodeHash));
     }
 }
@@ -365,8 +396,9 @@ fn debug_output_holds_no_secrets() {
     };
     let array = Value::Array(vec![(Key::Text(secret.into()), secret.into())]);
     let output = format!(
-        "{:?} {:?} {:?} {:?} {:?} {:?} {:?} {:?}",
+        "{:?} {:?} {:?} {:?} {:?} {:?} {:?} {:?} {:?}",
         AppKey::parse(secret).unwrap(),
+        guess(secret, 1),
         link,
         LinkToken::parse(&link.full_token()).unwrap(),
         Envelope::open(&Envelope::seal("rust:x", secret, &key()), &key()).unwrap(),

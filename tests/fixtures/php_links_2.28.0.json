@@ -1,0 +1,166 @@
+{
+    "key": "base64:AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+    "now": 1800000000,
+    "links": {
+        "login": {
+            "id": "d2e39149-51c9-41bc-bcc5-9cd37a2319ee",
+            "token": "DPqdAka8alpfk4zZt6bxaQYPS5YxnFWIx0tHe1IrkjVTQTUE8p9J2kcXORq5J6xa",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\LoginAction\",\"value\":\"O:29:\\\"MagicLink\\\\Actions\\\\LoginAction\\\":5:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"d2e39149-51c9-41bc-bcc5-9cd37a2319ee\\\";s:15:\\\"\\u0000*\\u0000httpResponse\\\";s:1613:\\\"{\\\"type\\\":\\\"Illuminate\\\\\\\\Http\\\\\\\\RedirectResponse\\\",\\\"value\\\":\\\"O:32:\\\\\\\"Illuminate\\\\\\\\Http\\\\\\\\RedirectResponse\\\\\\\":11:{s:7:\\\\\\\"headers\\\\\\\";O:50:\\\\\\\"Symfony\\\\\\\\Component\\\\\\\\HttpFoundation\\\\\\\\ResponseHeaderBag\\\\\\\":6:{s:10:\\\\\\\"\\\\u0000*\\\\u0000headers\\\\\\\";a:4:{s:13:\\\\\\\"cache-control\\\\\\\";a:1:{i:0;s:17:\\\\\\\"no-cache, private\\\\\\\";}s:4:\\\\\\\"date\\\\\\\";a:1:{i:0;s:29:\\\\\\\"Thu, 24 Dec 2026 17:35:13 GMT\\\\\\\";}s:8:\\\\\\\"location\\\\\\\";a:1:{i:0;s:1:\\\\\\\"\\\\\\/\\\\\\\";}s:12:\\\\\\\"content-type\\\\\\\";a:1:{i:0;s:24:\\\\\\\"text\\\\\\/html; charset=utf-8\\\\\\\";}}s:15:\\\\\\\"\\\\u0000*\\\\u0000cacheControl\\\\\\\";a:0:{}s:23:\\\\\\\"\\\\u0000*\\\\u0000computedCacheControl\\\\\\\";a:2:{s:8:\\\\\\\"no-cache\\\\\\\";b:1;s:7:\\\\\\\"private\\\\\\\";b:1;}s:10:\\\\\\\"\\\\u0000*\\\\u0000cookies\\\\\\\";a:0:{}s:14:\\\\\\\"\\\\u0000*\\\\u0000headerNames\\\\\\\";a:4:{s:13:\\\\\\\"cache-control\\\\\\\";s:13:\\\\\\\"Cache-Control\\\\\\\";s:4:\\\\\\\"date\\\\\\\";s:4:\\\\\\\"Date\\\\\\\";s:8:\\\\\\\"location\\\\\\\";s:8:\\\\\\\"Location\\\\\\\";s:12:\\\\\\\"content-type\\\\\\\";s:12:\\\\\\\"Content-Type\\\\\\\";}s:69:\\\\\\\"\\\\u0000Symfony\\\\\\\\Component\\\\\\\\HttpFoundation\\\\\\\\ResponseHeaderBag\\\\u0000tokenCacheControl\\\\\\\";a:2:{i:0;a:0:{}i:1;s:0:\\\\\\\"\\\\\\\";}}s:10:\\\\\\\"\\\\u0000*\\\\u0000content\\\\\\\";s:250:\\\\\\\"<!DOCTYPE html>\\\\n<html>\\\\n    <head>\\\\n        <meta charset=\\\\\\\"UTF-8\\\\\\\" \\\\\\/>\\\\n        <meta http-equiv=\\\\\\\"refresh\\\\\\\" content=\\\\\\\"0;url='\\\\\\/'\\\\\\\" \\\\\\/>\\\\n\\\\n        <title>Redirecting to \\\\\\/<\\\\\\/title>\\\\n    <\\\\\\/head>\\\\n    <body>\\\\n        Redirecting to <a href=\\\\\\\"\\\\\\/\\\\\\\">\\\\\\/<\\\\\\/a>.\\\\n    <\\\\\\/body>\\\\n<\\\\\\/html>\\\\\\\";s:10:\\\\\\\"\\\\u0000*\\\\u0000version\\\\\\\";s:3:\\\\\\\"1.0\\\\\\\";s:13:\\\\\\\"\\\\u0000*\\\\u0000statusCode\\\\\\\";i:302;s:13:\\\\\\\"\\\\u0000*\\\\u0000statusText\\\\\\\";s:5:\\\\\\\"Found\\\\\\\";s:10:\\\\\\\"\\\\u0000*\\\\u0000charset\\\\\\\";N;s:12:\\\\\\\"\\\\u0000*\\\\u0000targetUrl\\\\\\\";s:1:\\\\\\\"\\\\\\/\\\\\\\";s:10:\\\\\\\"\\\\u0000*\\\\u0000request\\\\\\\";N;s:10:\\\\\\\"\\\\u0000*\\\\u0000session\\\\\\\";N;s:8:\\\\\\\"original\\\\\\\";N;s:9:\\\\\\\"exception\\\\\\\";N;}\\\",\\\"signed\\\":\\\"OM\\\\\\/XdPxW94zYfHV1g+58R+Uyk43JrnhCpmh2pRA60Cw=\\\"}\\\";s:17:\\\"\\u0000*\\u0000authIdentifier\\\";i:42;s:8:\\\"\\u0000*\\u0000guard\\\";N;s:11:\\\"\\u0000*\\u0000remember\\\";b:0;}\",\"signed\":\"enCquuVMBRyHgjfhT362O8y2\\/aFiM7PcD3yBCFLyWNQ=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "d2e39149-51c9-41bc-bcc5-9cd37a2319ee%3ADPqdAka8alpfk4zZt6bxaQYPS5YxnFWIx0tHe1IrkjVTQTUE8p9J2kcXORq5J6xa"
+        },
+        "login_full": {
+            "id": "68dfd939-9da2-4f14-b251-92843e5baf91",
+            "token": "dZvXhTVf80EKHNwIalfBrTT0em71MR09QBrv6AzrXZbrtMyPi5CKasekET1m8xMX",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\LoginAction\",\"value\":\"O:29:\\\"MagicLink\\\\Actions\\\\LoginAction\\\":5:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"68dfd939-9da2-4f14-b251-92843e5baf91\\\";s:15:\\\"\\u0000*\\u0000httpResponse\\\";s:1948:\\\"{\\\"type\\\":\\\"Illuminate\\\\\\\\Http\\\\\\\\RedirectResponse\\\",\\\"value\\\":\\\"O:32:\\\\\\\"Illuminate\\\\\\\\Http\\\\\\\\RedirectResponse\\\\\\\":11:{s:7:\\\\\\\"headers\\\\\\\";O:50:\\\\\\\"Symfony\\\\\\\\Component\\\\\\\\HttpFoundation\\\\\\\\ResponseHeaderBag\\\\\\\":6:{s:10:\\\\\\\"\\\\u0000*\\\\u0000headers\\\\\\\";a:4:{s:13:\\\\\\\"cache-control\\\\\\\";a:1:{i:0;s:17:\\\\\\\"no-cache, private\\\\\\\";}s:4:\\\\\\\"date\\\\\\\";a:1:{i:0;s:29:\\\\\\\"Thu, 24 Dec 2026 17:35:13 GMT\\\\\\\";}s:8:\\\\\\\"location\\\\\\\";a:1:{i:0;s:33:\\\\\\\"https:\\\\\\/\\\\\\/app.test\\\\\\/a?b=1&c='x'\\\\\\\"<\\\\u00fc>\\\\\\\";}s:12:\\\\\\\"content-type\\\\\\\";a:1:{i:0;s:24:\\\\\\\"text\\\\\\/html; charset=utf-8\\\\\\\";}}s:15:\\\\\\\"\\\\u0000*\\\\u0000cacheControl\\\\\\\";a:0:{}s:23:\\\\\\\"\\\\u0000*\\\\u0000computedCacheControl\\\\\\\";a:2:{s:8:\\\\\\\"no-cache\\\\\\\";b:1;s:7:\\\\\\\"private\\\\\\\";b:1;}s:10:\\\\\\\"\\\\u0000*\\\\u0000cookies\\\\\\\";a:0:{}s:14:\\\\\\\"\\\\u0000*\\\\u0000headerNames\\\\\\\";a:4:{s:13:\\\\\\\"cache-control\\\\\\\";s:13:\\\\\\\"Cache-Control\\\\\\\";s:4:\\\\\\\"date\\\\\\\";s:4:\\\\\\\"Date\\\\\\\";s:8:\\\\\\\"location\\\\\\\";s:8:\\\\\\\"Location\\\\\\\";s:12:\\\\\\\"content-type\\\\\\\";s:12:\\\\\\\"Content-Type\\\\\\\";}s:69:\\\\\\\"\\\\u0000Symfony\\\\\\\\Component\\\\\\\\HttpFoundation\\\\\\\\ResponseHeaderBag\\\\u0000tokenCacheControl\\\\\\\";a:2:{i:0;a:0:{}i:1;s:0:\\\\\\\"\\\\\\\";}}s:10:\\\\\\\"\\\\u0000*\\\\u0000content\\\\\\\";s:478:\\\\\\\"<!DOCTYPE html>\\\\n<html>\\\\n    <head>\\\\n        <meta charset=\\\\\\\"UTF-8\\\\\\\" \\\\\\/>\\\\n        <meta http-equiv=\\\\\\\"refresh\\\\\\\" content=\\\\\\\"0;url='https:\\\\\\/\\\\\\/app.test\\\\\\/a?b=1&amp;c=&#039;x&#039;&quot;&lt;\\\\u00fc&gt;'\\\\\\\" \\\\\\/>\\\\n\\\\n        <title>Redirecting to https:\\\\\\/\\\\\\/app.test\\\\\\/a?b=1&amp;c=&#039;x&#039;&quot;&lt;\\\\u00fc&gt;<\\\\\\/title>\\\\n    <\\\\\\/head>\\\\n    <body>\\\\n        Redirecting to <a href=\\\\\\\"https:\\\\\\/\\\\\\/app.test\\\\\\/a?b=1&amp;c=&#039;x&#039;&quot;&lt;\\\\u00fc&gt;\\\\\\\">https:\\\\\\/\\\\\\/app.test\\\\\\/a?b=1&amp;c=&#039;x&#039;&quot;&lt;\\\\u00fc&gt;<\\\\\\/a>.\\\\n    <\\\\\\/body>\\\\n<\\\\\\/html>\\\\\\\";s:10:\\\\\\\"\\\\u0000*\\\\u0000version\\\\\\\";s:3:\\\\\\\"1.0\\\\\\\";s:13:\\\\\\\"\\\\u0000*\\\\u0000statusCode\\\\\\\";i:303;s:13:\\\\\\\"\\\\u0000*\\\\u0000statusText\\\\\\\";s:9:\\\\\\\"See Other\\\\\\\";s:10:\\\\\\\"\\\\u0000*\\\\u0000charset\\\\\\\";N;s:12:\\\\\\\"\\\\u0000*\\\\u0000targetUrl\\\\\\\";s:33:\\\\\\\"https:\\\\\\/\\\\\\/app.test\\\\\\/a?b=1&c='x'\\\\\\\"<\\\\u00fc>\\\\\\\";s:10:\\\\\\\"\\\\u0000*\\\\u0000request\\\\\\\";N;s:10:\\\\\\\"\\\\u0000*\\\\u0000session\\\\\\\";N;s:8:\\\\\\\"original\\\\\\\";N;s:9:\\\\\\\"exception\\\\\\\";N;}\\\",\\\"signed\\\":\\\"C4MI2MzDsjqz34TIxf4ALsTdrpHkDojCCrDaqptRBUE=\\\"}\\\";s:17:\\\"\\u0000*\\u0000authIdentifier\\\";s:9:\\\"0190-\\u00e4\\u00f6\\\";s:8:\\\"\\u0000*\\u0000guard\\\";s:5:\\\"admin\\\";s:11:\\\"\\u0000*\\u0000remember\\\";b:1;}\",\"signed\":\"oiijKFKCrRJEIvtE\\/ebLbNMM1SWidhirdUqBXkK5i44=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "68dfd939-9da2-4f14-b251-92843e5baf91%3AdZvXhTVf80EKHNwIalfBrTT0em71MR09QBrv6AzrXZbrtMyPi5CKasekET1m8xMX"
+        },
+        "login_subclass": {
+            "id": "d3d22c69-e8d1-4154-9079-7fd82a5cf655",
+            "token": "hxwEmmG1YeD2l1HTfY7A2M109yDCoBjvkoAu3dAi22iqxMsV78C4jtx5rmVKD5Qh",
+            "action": "{\"type\":\"App\\\\Actions\\\\WelcomeLogin\",\"value\":\"O:24:\\\"App\\\\Actions\\\\WelcomeLogin\\\":5:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"d3d22c69-e8d1-4154-9079-7fd82a5cf655\\\";s:15:\\\"\\u0000*\\u0000httpResponse\\\";s:1502:\\\"{\\\"type\\\":\\\"Illuminate\\\\\\\\Http\\\\\\\\RedirectResponse\\\",\\\"value\\\":\\\"O:32:\\\\\\\"Illuminate\\\\\\\\Http\\\\\\\\RedirectResponse\\\\\\\":11:{s:7:\\\\\\\"headers\\\\\\\";O:50:\\\\\\\"Symfony\\\\\\\\Component\\\\\\\\HttpFoundation\\\\\\\\ResponseHeaderBag\\\\\\\":6:{s:10:\\\\\\\"\\\\u0000*\\\\u0000headers\\\\\\\";a:3:{s:4:\\\\\\\"date\\\\\\\";a:1:{i:0;s:29:\\\\\\\"Thu, 24 Dec 2026 17:35:13 GMT\\\\\\\";}s:8:\\\\\\\"location\\\\\\\";a:1:{i:0;s:5:\\\\\\\"\\\\\\/home\\\\\\\";}s:12:\\\\\\\"content-type\\\\\\\";a:1:{i:0;s:24:\\\\\\\"text\\\\\\/html; charset=utf-8\\\\\\\";}}s:15:\\\\\\\"\\\\u0000*\\\\u0000cacheControl\\\\\\\";a:0:{}s:23:\\\\\\\"\\\\u0000*\\\\u0000computedCacheControl\\\\\\\";a:0:{}s:10:\\\\\\\"\\\\u0000*\\\\u0000cookies\\\\\\\";a:0:{}s:14:\\\\\\\"\\\\u0000*\\\\u0000headerNames\\\\\\\";a:3:{s:4:\\\\\\\"date\\\\\\\";s:4:\\\\\\\"Date\\\\\\\";s:8:\\\\\\\"location\\\\\\\";s:8:\\\\\\\"Location\\\\\\\";s:12:\\\\\\\"content-type\\\\\\\";s:12:\\\\\\\"Content-Type\\\\\\\";}s:69:\\\\\\\"\\\\u0000Symfony\\\\\\\\Component\\\\\\\\HttpFoundation\\\\\\\\ResponseHeaderBag\\\\u0000tokenCacheControl\\\\\\\";a:2:{i:0;a:0:{}i:1;s:0:\\\\\\\"\\\\\\\";}}s:10:\\\\\\\"\\\\u0000*\\\\u0000content\\\\\\\";s:266:\\\\\\\"<!DOCTYPE html>\\\\n<html>\\\\n    <head>\\\\n        <meta charset=\\\\\\\"UTF-8\\\\\\\" \\\\\\/>\\\\n        <meta http-equiv=\\\\\\\"refresh\\\\\\\" content=\\\\\\\"0;url='\\\\\\/home'\\\\\\\" \\\\\\/>\\\\n\\\\n        <title>Redirecting to \\\\\\/home<\\\\\\/title>\\\\n    <\\\\\\/head>\\\\n    <body>\\\\n        Redirecting to <a href=\\\\\\\"\\\\\\/home\\\\\\\">\\\\\\/home<\\\\\\/a>.\\\\n    <\\\\\\/body>\\\\n<\\\\\\/html>\\\\\\\";s:10:\\\\\\\"\\\\u0000*\\\\u0000version\\\\\\\";s:3:\\\\\\\"1.0\\\\\\\";s:13:\\\\\\\"\\\\u0000*\\\\u0000statusCode\\\\\\\";i:301;s:13:\\\\\\\"\\\\u0000*\\\\u0000statusText\\\\\\\";s:17:\\\\\\\"Moved Permanently\\\\\\\";s:10:\\\\\\\"\\\\u0000*\\\\u0000charset\\\\\\\";N;s:12:\\\\\\\"\\\\u0000*\\\\u0000targetUrl\\\\\\\";s:5:\\\\\\\"\\\\\\/home\\\\\\\";s:10:\\\\\\\"\\\\u0000*\\\\u0000request\\\\\\\";N;s:10:\\\\\\\"\\\\u0000*\\\\u0000session\\\\\\\";N;s:8:\\\\\\\"original\\\\\\\";N;s:9:\\\\\\\"exception\\\\\\\";N;}\\\",\\\"signed\\\":\\\"I4+ZobL+hYbSG6b6j+NkxKmUPDoUel1gsMs5666gO0U=\\\"}\\\";s:17:\\\"\\u0000*\\u0000authIdentifier\\\";i:42;s:8:\\\"\\u0000*\\u0000guard\\\";s:3:\\\"web\\\";s:11:\\\"\\u0000*\\u0000remember\\\";b:0;}\",\"signed\":\"i4dlTP2OK60XuXBZ5cyfeFIX7Ti8uMteo0iykOv4k1c=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "d3d22c69-e8d1-4154-9079-7fd82a5cf655%3AhxwEmmG1YeD2l1HTfY7A2M109yDCoBjvkoAu3dAi22iqxMsV78C4jtx5rmVKD5Qh"
+        },
+        "text": {
+            "id": "c5acd330-8d61-452a-93af-e71e57067625",
+            "token": "BtpPgjVHb0lc1fnK0DCJZMIH8nbjKjeSqXaARRneJBWxmInbgdHXB7PVc38VrFTG",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\ResponseAction\",\"value\":\"O:32:\\\"MagicLink\\\\Actions\\\\ResponseAction\\\":2:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"c5acd330-8d61-452a-93af-e71e57067625\\\";s:15:\\\"\\u0000*\\u0000httpResponse\\\";s:135:\\\"{\\\"type\\\":\\\"string\\\",\\\"value\\\":\\\"<p>Gr\\\\u00fc\\\\u00dfe, \\\\u4e16\\\\u754c \\\\ud83c\\\\udf89<\\\\\\/p>\\\",\\\"signed\\\":\\\"N0\\\\\\/+mvehyvlhxzWNj1JedCkjcz7W61NMBvtExBO+NQk=\\\"}\\\";}\",\"signed\":\"nVJfR86Q5krLTfvsWU3RrS8q70CgYN8RNii3iby6gjI=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "c5acd330-8d61-452a-93af-e71e57067625%3ABtpPgjVHb0lc1fnK0DCJZMIH8nbjKjeSqXaARRneJBWxmInbgdHXB7PVc38VrFTG"
+        },
+        "json": {
+            "id": "43788b01-62bc-4a5f-bceb-75225a7dbe15",
+            "token": "AE1kXqzjCo6M9lGxpgSUqu3QBmjNhkSaUQ1zjbg1KajShlAsXNNliFEmVwAlGvvh",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\ResponseAction\",\"value\":\"O:32:\\\"MagicLink\\\\Actions\\\\ResponseAction\\\":2:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"43788b01-62bc-4a5f-bceb-75225a7dbe15\\\";s:15:\\\"\\u0000*\\u0000httpResponse\\\";s:143:\\\"{\\\"type\\\":\\\"array\\\",\\\"value\\\":\\\"{\\\\\\\"items\\\\\\\":[1,\\\\\\\"zwei\\\\\\\",null],\\\\\\\"ok\\\\\\\":true,\\\\\\\"url\\\\\\\":\\\\\\\"a\\\\\\\\\\\\\\/b\\\\\\\"}\\\",\\\"signed\\\":\\\"bIQA0l9HOsWF0RWf4BSfH9aSDzcXynH6KXNb9vFkuNA=\\\"}\\\";}\",\"signed\":\"PpceZjIo8SIWSDXN1YICTFrhzqbLLHjEmMglveA\\/vQg=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "43788b01-62bc-4a5f-bceb-75225a7dbe15%3AAE1kXqzjCo6M9lGxpgSUqu3QBmjNhkSaUQ1zjbg1KajShlAsXNNliFEmVwAlGvvh"
+        },
+        "response_object": {
+            "id": "9121652d-5af2-4139-b6d6-4a39ac87e120",
+            "token": "YIXG4EoxC48OOFfEBtrw6X6EziI9wRGzMI89z8GJweV3yMAlBQoh8m6uJllJv4kf",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\ResponseAction\",\"value\":\"O:32:\\\"MagicLink\\\\Actions\\\\ResponseAction\\\":2:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"9121652d-5af2-4139-b6d6-4a39ac87e120\\\";s:15:\\\"\\u0000*\\u0000httpResponse\\\";s:1050:\\\"{\\\"type\\\":\\\"Illuminate\\\\\\\\Http\\\\\\\\Response\\\",\\\"value\\\":\\\"O:24:\\\\\\\"Illuminate\\\\\\\\Http\\\\\\\\Response\\\\\\\":8:{s:7:\\\\\\\"headers\\\\\\\";O:50:\\\\\\\"Symfony\\\\\\\\Component\\\\\\\\HttpFoundation\\\\\\\\ResponseHeaderBag\\\\\\\":6:{s:10:\\\\\\\"\\\\u0000*\\\\u0000headers\\\\\\\";a:2:{s:13:\\\\\\\"cache-control\\\\\\\";a:1:{i:0;s:17:\\\\\\\"no-cache, private\\\\\\\";}s:4:\\\\\\\"date\\\\\\\";a:1:{i:0;s:29:\\\\\\\"Thu, 24 Dec 2026 17:35:13 GMT\\\\\\\";}}s:15:\\\\\\\"\\\\u0000*\\\\u0000cacheControl\\\\\\\";a:0:{}s:23:\\\\\\\"\\\\u0000*\\\\u0000computedCacheControl\\\\\\\";a:2:{s:8:\\\\\\\"no-cache\\\\\\\";b:1;s:7:\\\\\\\"private\\\\\\\";b:1;}s:10:\\\\\\\"\\\\u0000*\\\\u0000cookies\\\\\\\";a:0:{}s:14:\\\\\\\"\\\\u0000*\\\\u0000headerNames\\\\\\\";a:2:{s:13:\\\\\\\"cache-control\\\\\\\";s:13:\\\\\\\"Cache-Control\\\\\\\";s:4:\\\\\\\"date\\\\\\\";s:4:\\\\\\\"Date\\\\\\\";}s:69:\\\\\\\"\\\\u0000Symfony\\\\\\\\Component\\\\\\\\HttpFoundation\\\\\\\\ResponseHeaderBag\\\\u0000tokenCacheControl\\\\\\\";a:2:{i:0;a:0:{}i:1;s:0:\\\\\\\"\\\\\\\";}}s:10:\\\\\\\"\\\\u0000*\\\\u0000content\\\\\\\";s:6:\\\\\\\"teapot\\\\\\\";s:10:\\\\\\\"\\\\u0000*\\\\u0000version\\\\\\\";s:3:\\\\\\\"1.0\\\\\\\";s:13:\\\\\\\"\\\\u0000*\\\\u0000statusCode\\\\\\\";i:418;s:13:\\\\\\\"\\\\u0000*\\\\u0000statusText\\\\\\\";s:12:\\\\\\\"I'm a teapot\\\\\\\";s:10:\\\\\\\"\\\\u0000*\\\\u0000charset\\\\\\\";N;s:8:\\\\\\\"original\\\\\\\";s:6:\\\\\\\"teapot\\\\\\\";s:9:\\\\\\\"exception\\\\\\\";N;}\\\",\\\"signed\\\":\\\"nH61+1NSOQB6kyxWAnOeJ20+mbpmU4aHfIxBrbBCN+M=\\\"}\\\";}\",\"signed\":\"ANXnyNMm7nQOXOWgMXxG86m4J5Kxg6mQZPI0ZS8w+QY=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "9121652d-5af2-4139-b6d6-4a39ac87e120%3AYIXG4EoxC48OOFfEBtrw6X6EziI9wRGzMI89z8GJweV3yMAlBQoh8m6uJllJv4kf"
+        },
+        "closure": {
+            "id": "ee6475ee-cd23-4c30-9858-d29550219f2a",
+            "token": "6NiKGaOIZF2sM4fCx403sk2dpBzZ4auB8oRbxpuMOcnAUNw0P51y39j3XO5tyJCf",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\ResponseAction\",\"value\":\"O:32:\\\"MagicLink\\\\Actions\\\\ResponseAction\\\":2:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"ee6475ee-cd23-4c30-9858-d29550219f2a\\\";s:15:\\\"\\u0000*\\u0000httpResponse\\\";s:553:\\\"{\\\"type\\\":\\\"closure\\\",\\\"value\\\":\\\"O:47:\\\\\\\"Laravel\\\\\\\\SerializableClosure\\\\\\\\SerializableClosure\\\\\\\":1:{s:12:\\\\\\\"serializable\\\\\\\";O:46:\\\\\\\"Laravel\\\\\\\\SerializableClosure\\\\\\\\Serializers\\\\\\\\Signed\\\\\\\":2:{s:12:\\\\\\\"serializable\\\\\\\";s:200:\\\\\\\"O:46:\\\\\\\"Laravel\\\\\\\\SerializableClosure\\\\\\\\Serializers\\\\\\\\Native\\\\\\\":5:{s:3:\\\\\\\"use\\\\\\\";a:0:{}s:8:\\\\\\\"function\\\\\\\";s:25:\\\\\\\"fn () => 'from a closure'\\\\\\\";s:5:\\\\\\\"scope\\\\\\\";N;s:4:\\\\\\\"this\\\\\\\";N;s:4:\\\\\\\"self\\\\\\\";s:32:\\\\\\\"000000000000033a0000000000000000\\\\\\\";}\\\\\\\";s:4:\\\\\\\"hash\\\\\\\";s:44:\\\\\\\"9aycQ43s13rsRYaVZ8CCsBGhqNxfJn8KycKE3wf3fXU=\\\\\\\";}}\\\",\\\"signed\\\":\\\"WgSItZR3FDrC\\\\\\/xg2a0paOmUIDVsQqrqXTO99qFMEaDU=\\\"}\\\";}\",\"signed\":\"JmQiJ25XdgAFbonvm0BQOclfEX0W9\\/Qs\\/VLlUS\\/3J4I=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "ee6475ee-cd23-4c30-9858-d29550219f2a%3A6NiKGaOIZF2sM4fCx403sk2dpBzZ4auB8oRbxpuMOcnAUNw0P51y39j3XO5tyJCf"
+        },
+        "download": {
+            "id": "fc77f9a1-1709-44c3-85b3-d3bfb0742f0a",
+            "token": "GUyVVdokMfWHMtwCS30A5H8zXlYlJPUbYc0fFhs3LNHIazio8tLJt6lAElxBr19k",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\DownloadFileAction\",\"value\":\"O:36:\\\"MagicLink\\\\Actions\\\\DownloadFileAction\\\":5:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"fc77f9a1-1709-44c3-85b3-d3bfb0742f0a\\\";s:7:\\\"\\u0000*\\u0000path\\\";s:19:\\\"reports\\/gr\\u00f6\\u00dfe.txt\\\";s:7:\\\"\\u0000*\\u0000name\\\";s:10:\\\"report.txt\\\";s:10:\\\"\\u0000*\\u0000headers\\\";a:1:{s:6:\\\"X-Test\\\";s:3:\\\"yes\\\";}s:7:\\\"\\u0000*\\u0000disk\\\";s:5:\\\"files\\\";}\",\"signed\":\"NlUO5JQZfpmAyTL1HT93xh1VZIJ4aJMAc2Aiva9ESUo=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "fc77f9a1-1709-44c3-85b3-d3bfb0742f0a%3AGUyVVdokMfWHMtwCS30A5H8zXlYlJPUbYc0fFhs3LNHIazio8tLJt6lAElxBr19k"
+        },
+        "inline": {
+            "id": "90a8cc3c-3a71-4ec0-92aa-d61fb741c1e4",
+            "token": "jOoB7JmUBknmxpxKcS8x0Bq6INikWRdrYk9YVAWhSCDwkFFWhiXcZRA6JM068PHk",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\InlineFileAction\",\"value\":\"O:34:\\\"MagicLink\\\\Actions\\\\InlineFileAction\\\":5:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"90a8cc3c-3a71-4ec0-92aa-d61fb741c1e4\\\";s:7:\\\"\\u0000*\\u0000path\\\";s:9:\\\"plain.txt\\\";s:7:\\\"\\u0000*\\u0000name\\\";N;s:10:\\\"\\u0000*\\u0000headers\\\";a:0:{}s:7:\\\"\\u0000*\\u0000disk\\\";N;}\",\"signed\":\"yIHR5hQ+gjV48LTRGEiCnZ1Kw4AYhVWpCmqXbcgO9ko=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "90a8cc3c-3a71-4ec0-92aa-d61fb741c1e4%3AjOoB7JmUBknmxpxKcS8x0Bq6INikWRdrYk9YVAWhSCDwkFFWhiXcZRA6JM068PHk"
+        },
+        "view": {
+            "id": "73d2bc77-ff71-4545-adef-d8dc41ad0be0",
+            "token": "UETQZBUHG7F9yWQkBfK0ijTRsNeJe6zq5Gc7hvuhhs7LaivwaYg8SGA7QxEeF98J",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\ViewAction\",\"value\":\"O:28:\\\"MagicLink\\\\Actions\\\\ViewAction\\\":4:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"73d2bc77-ff71-4545-adef-d8dc41ad0be0\\\";s:7:\\\"\\u0000*\\u0000view\\\";s:7:\\\"welcome\\\";s:7:\\\"\\u0000*\\u0000data\\\";a:1:{s:4:\\\"name\\\";s:4:\\\"Zo\\u00eb\\\";}s:12:\\\"\\u0000*\\u0000mergeData\\\";a:0:{}}\",\"signed\":\"8bbKqKsWTAlMSVw9YMsjFqhMBQBwt9raDc\\/zzH9Mk9M=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "73d2bc77-ff71-4545-adef-d8dc41ad0be0%3AUETQZBUHG7F9yWQkBfK0ijTRsNeJe6zq5Gc7hvuhhs7LaivwaYg8SGA7QxEeF98J"
+        },
+        "controller": {
+            "id": "30a4b2c4-b4ee-4095-badd-c772ecc54896",
+            "token": "njVmAL3wrM94oVjVBrWgBTuitNRTpQ8j4XyWxirbEP2MEfL13pPqF5WbOdeBgLT4",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\ControllerAction\",\"value\":\"O:34:\\\"MagicLink\\\\Actions\\\\ControllerAction\\\":3:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"30a4b2c4-b4ee-4095-badd-c772ecc54896\\\";s:51:\\\"\\u0000MagicLink\\\\Actions\\\\ControllerAction\\u0000controllerClass\\\";s:25:\\\"App\\\\Http\\\\ReportController\\\";s:42:\\\"\\u0000MagicLink\\\\Actions\\\\ControllerAction\\u0000method\\\";s:4:\\\"show\\\";}\",\"signed\":\"04XgKEZvBZwTrGK1ofqBmerP0f78BhIXYuk4pN+3k5o=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "30a4b2c4-b4ee-4095-badd-c772ecc54896%3AnjVmAL3wrM94oVjVBrWgBTuitNRTpQ8j4XyWxirbEP2MEfL13pPqF5WbOdeBgLT4"
+        },
+        "custom": {
+            "id": "065e4e86-9e82-4945-8d04-65942dd0216b",
+            "token": "FP4IT7GV6h2hcFq2tYgOIUa1Xsaqsp7SLOJOgppiYpZJK49bGeaRz8bq3rWwDqwH",
+            "action": "{\"type\":\"App\\\\Actions\\\\Invite\",\"value\":\"O:18:\\\"App\\\\Actions\\\\Invite\\\":5:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"065e4e86-9e82-4945-8d04-65942dd0216b\\\";s:4:\\\"note\\\";s:39:\\\"Gr\\u00fc\\u00dfe, \\u4e16\\u754c \\ud83c\\udf89 \\\"quoted\\\" \\/ \\\\ ; } {\\\";s:7:\\\"\\u0000*\\u0000tags\\\";a:3:{i:0;s:1:\\\"a\\\";s:3:\\\"key\\\";d:1.5;i:9;a:3:{i:0;b:0;i:1;N;i:2;i:-3;}}s:25:\\\"\\u0000App\\\\Actions\\\\Invite\\u0000guest\\\";O:14:\\\"App\\\\Data\\\\Guest\\\":4:{s:5:\\\"email\\\";s:14:\\\"guest@app.test\\\";s:4:\\\"name\\\";N;s:10:\\\"\\u0000*\\u0000account\\\";i:7;s:26:\\\"\\u0000App\\\\Data\\\\Guest\\u0000newsletter\\\";b:1;}s:24:\\\"\\u0000App\\\\Actions\\\\Invite\\u0000next\\\";s:21:\\\"https:\\/\\/app.test\\/next\\\";}\",\"signed\":\"jcSOAdOoYbPzYg5f3IF+gnnoAKq5XycokPoqy4Ha4J4=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "065e4e86-9e82-4945-8d04-65942dd0216b%3AFP4IT7GV6h2hcFq2tYgOIUa1Xsaqsp7SLOJOgppiYpZJK49bGeaRz8bq3rWwDqwH"
+        },
+        "forever": {
+            "id": "6c00d720-8f19-4b63-8e8b-6f02c2a9b492",
+            "token": "g43U3HGJG67DvKoXkf59urNXVUdpdtGyK3PDNP0yuUyoyvJTnwgecdTEGwKUTIvn",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\ResponseAction\",\"value\":\"O:32:\\\"MagicLink\\\\Actions\\\\ResponseAction\\\":2:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"6c00d720-8f19-4b63-8e8b-6f02c2a9b492\\\";s:15:\\\"\\u0000*\\u0000httpResponse\\\";s:85:\\\"{\\\"type\\\":\\\"string\\\",\\\"value\\\":\\\"x\\\",\\\"signed\\\":\\\"em4n0w4RL+S4OX0NQbxqyo4Tnnf03j7YAm+il47vdAY=\\\"}\\\";}\",\"signed\":\"M5FHrzrwABpt8kPNq6I8SEWYW3Edzx3669MVtk33qlo=\"}",
+            "num_visits": 0,
+            "max_visits": null,
+            "available_at": null,
+            "access_code": null,
+            "path": "6c00d720-8f19-4b63-8e8b-6f02c2a9b492%3Ag43U3HGJG67DvKoXkf59urNXVUdpdtGyK3PDNP0yuUyoyvJTnwgecdTEGwKUTIvn"
+        },
+        "lifetime_zero": {
+            "id": "db347838-f12a-4850-a178-6ccc854fbfcc",
+            "token": "1mXlqZZgXu68UmIC44t44SARlAQtryjLDLpMBzEyacnTjcLkH41VZTrs4oxh7S7v",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\ResponseAction\",\"value\":\"O:32:\\\"MagicLink\\\\Actions\\\\ResponseAction\\\":2:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"db347838-f12a-4850-a178-6ccc854fbfcc\\\";s:15:\\\"\\u0000*\\u0000httpResponse\\\";s:85:\\\"{\\\"type\\\":\\\"string\\\",\\\"value\\\":\\\"x\\\",\\\"signed\\\":\\\"em4n0w4RL+S4OX0NQbxqyo4Tnnf03j7YAm+il47vdAY=\\\"}\\\";}\",\"signed\":\"Pfi9aJyNlFqbujuEbBEYUiiF5hXYz9AGT5pGb\\/R7Plc=\"}",
+            "num_visits": 0,
+            "max_visits": null,
+            "available_at": null,
+            "access_code": null,
+            "path": "db347838-f12a-4850-a178-6ccc854fbfcc%3A1mXlqZZgXu68UmIC44t44SARlAQtryjLDLpMBzEyacnTjcLkH41VZTrs4oxh7S7v"
+        },
+        "access_code": {
+            "id": "8267a2cc-2085-4748-9476-383820607fd8",
+            "token": "sJq7Le0pegV7R08SWgF2kIXeJIjhfGYHsHtrTkRqDved62NVmHLP45MSVxRVWl93",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\ResponseAction\",\"value\":\"O:32:\\\"MagicLink\\\\Actions\\\\ResponseAction\\\":2:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"8267a2cc-2085-4748-9476-383820607fd8\\\";s:15:\\\"\\u0000*\\u0000httpResponse\\\";s:85:\\\"{\\\"type\\\":\\\"string\\\",\\\"value\\\":\\\"x\\\",\\\"signed\\\":\\\"em4n0w4RL+S4OX0NQbxqyo4Tnnf03j7YAm+il47vdAY=\\\"}\\\";}\",\"signed\":\"UTY+VOjEe3JqIGBYCrqe7jtuayGHxtCtLCdus23xjoI=\"}",
+            "num_visits": 0,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": "$2y$04$zcFReOlNEeASvhGUwH/IdO7zxinfnItZvYuGP.0CcMc7wXe3EwyU6",
+            "path": "8267a2cc-2085-4748-9476-383820607fd8%3AsJq7Le0pegV7R08SWgF2kIXeJIjhfGYHsHtrTkRqDved62NVmHLP45MSVxRVWl93"
+        },
+        "used_up": {
+            "id": "dc45a6e1-3b52-4c15-a8e9-f02feb186ab5",
+            "token": "KHAhExW0Tp9JP7YOWhvo7QInNRpOZTDAujbBC29dgNpZz35j7qiJC6ezYJ80VQif",
+            "action": "{\"type\":\"MagicLink\\\\Actions\\\\ResponseAction\",\"value\":\"O:32:\\\"MagicLink\\\\Actions\\\\ResponseAction\\\":2:{s:14:\\\"\\u0000*\\u0000magiclinkId\\\";s:36:\\\"dc45a6e1-3b52-4c15-a8e9-f02feb186ab5\\\";s:15:\\\"\\u0000*\\u0000httpResponse\\\";s:85:\\\"{\\\"type\\\":\\\"string\\\",\\\"value\\\":\\\"x\\\",\\\"signed\\\":\\\"em4n0w4RL+S4OX0NQbxqyo4Tnnf03j7YAm+il47vdAY=\\\"}\\\";}\",\"signed\":\"c65T0fzA4FtnLhVszdBevbe4EymsfMSEU29STJ0+spA=\"}",
+            "num_visits": 3,
+            "max_visits": 3,
+            "available_at": 1800003600,
+            "access_code": null,
+            "path": "dc45a6e1-3b52-4c15-a8e9-f02feb186ab5%3AKHAhExW0Tp9JP7YOWhvo7QInNRpOZTDAujbBC29dgNpZz35j7qiJC6ezYJ80VQif"
+        }
+    }
+}

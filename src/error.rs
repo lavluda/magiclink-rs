@@ -8,7 +8,7 @@ pub enum Error {
     /// The text after `base64:` is not base64.
     #[error("the application key is not valid base64")]
     InvalidKey,
-    /// The action is a PHP object without a signature, as version 2.24.2 of the PHP package and older stored it.
+    /// The action is a PHP object without a signature, as version 2.24.1 of the PHP package and older stored it.
     #[error("the action has the old format without a signature")]
     UnsignedAction,
     /// The signature is missing or does not belong to this type, value and key.
@@ -29,7 +29,7 @@ pub enum Error {
     /// A JSON response must be an array or an object.
     #[error("the JSON response is not an array or an object")]
     InvalidJson,
-    /// The access code is `""` or `"0"`, is longer than 72 bytes, or has a `|` or a NUL. PHP can never accept those.
+    /// The access code is `""` or `"0"`, is longer than 72 bytes, or has a `|` or a NUL. Not every PHP version accepts those.
     #[error("the access code is empty, too long or has a character that is not allowed")]
     InvalidAccessCode,
     /// The random source of the operating system failed.
@@ -53,7 +53,10 @@ pub enum Refused {
     /// The link needs an access code and none was given. Ask the visitor for it.
     #[error("the link needs an access code")]
     AccessCodeRequired,
-    /// The access code is wrong.
+    /// Too many attempts for this link. The code was not compared. Answer with status 429.
+    #[error("too many attempts for the access code")]
+    TooManyAttempts,
+    /// The access code is wrong. Keep the attempt counted.
     #[error("the access code is wrong")]
     WrongAccessCode,
     /// The stored hash is not bcrypt.

@@ -5,6 +5,8 @@ use subtle::ConstantTimeEq;
 
 use crate::{Action, AppKey, Error, Refused};
 
+/// How many attempts for the access code of one link are compared before [`Refused::TooManyAttempts`].
+pub const MAX_ATTEMPTS: u32 = 5;
 const TOKEN_LENGTH: usize = 64;
 /// The default of Laravel.
 const BCRYPT_COST: u32 = 12;
@@ -88,8 +90,12 @@ impl Link {
 
     /// Check if a visitor may use the link at the Unix time `now`.
     ///
-    /// Count the visit after this and before you run the action. An access code makes this slow on purpose: do not
-    /// run it on an async thread, and limit the number of attempts.
+    /// `Ok` does not use up a visit. Count it with one conditional `UPDATE`, and run the action only when that
+    /// changed the row. If not, another request took the last visit.
+    ///
+    /// Call this without a guess first. Only after [`Refused::AccessCodeRequired`] count an attempt and call it
+    /// again with a [`Guess`], so that a visitor without the token cannot lock the link. Comparing a code is slow
+    /// on purpose: do not run it on an async thread.
     ///
     /// # Errors
     ///
@@ -97,7 +103,7 @@ impl Link {
     pub fn check(
         &self,
         token: &LinkToken,
-        access_code: Option<&str>,
+        guess: Option<Guess<'_>>,
         now: i64,
     ) -> Result<(), Refused> {
         if self.token.is_empty()
@@ -114,9 +120,12 @@ impl Link {
         let Some(hash) = &self.access_code else {
             return Ok(());
         };
-        let code = access_code.ok_or(Refused::AccessCodeRequired)?;
+        let guess = guess.ok_or(Refused::AccessCodeRequired)?;
+        if guess.attempt > MAX_ATTEMPTS {
+            return Err(Refused::TooManyAttempts);
+        }
 
-        match bcrypt::verify(code, hash) {
+        match bcrypt::verify(guess.code, hash) {
             Ok(true) => Ok(()),
             Ok(false) => Err(Refused::WrongAccessCode),
             Err(_) => Err(Refused::UnsupportedAccessCodeHash),
@@ -135,6 +144,26 @@ impl fmt::Debug for Link {
     }
 }
 
+/// An access code that a visitor sends, and which attempt it is.
+///
+/// This crate stores nothing, so it cannot count. Short codes are quickly found without a limit.
+#[derive(Clone, Copy)]
+pub struct Guess<'a> {
+    /// The code.
+    pub code: &'a str,
+    /// The number of attempts for this link in the last minutes, this one included: the first is 1. Count it in
+    /// one atomic step before the check, per link and not per IP address.
+    pub attempt: u32,
+}
+
+impl fmt::Debug for Guess<'_> {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.debug_struct("Guess")
+            .field("attempt", &self.attempt)
+            .finish_non_exhaustive()
+    }
+}
+
 /// The text `<id>:<token>` that a visitor sends.
 #[derive(Clone)]
 pub struct LinkToken {
@@ -143,14 +172,15 @@ pub struct LinkToken {
 }
 
 impl LinkToken {
-    /// Read `<id>:<token>` or `<id>%3A<token>`. `None` when a part is empty. As in PHP, a third part is ignored.
+    /// Read `<id>:<token>` or `<id>%3A<token>`. `None` when the id is not a UUID or the token is
+    /// empty. As in PHP, a third part is ignored.
     #[must_use]
     pub fn parse(text: &str) -> Option<Self> {
         let text = text.replacen("%3A", ":", 1).replacen("%3a", ":", 1);
         let mut parts = text.split(':');
         let (id, secret) = (parts.next()?, parts.next()?);
 
-        (!id.is_empty() && !secret.is_empty()).then(|| Self {
+        (is_uuid(id) && !secret.is_empty()).then(|| Self {
             id: id.to_owned(),
             secret: secret.to_owned(),
         })
@@ -169,6 +199,15 @@ impl fmt::Debug for LinkToken {
             .field("id", &self.id)
             .finish_non_exhaustive()
     }
+}
+
+/// PostgreSQL gives an error for a query with an id that is not a UUID.
+fn is_uuid(text: &str) -> bool {
+    text.len() == 36
+        && text.bytes().enumerate().all(|(index, byte)| match index {
+            8 | 13 | 18 | 23 => byte == b'-',
+            _ => byte.is_ascii_hexdigit(),
+        })
 }
 
 /// Letters and digits, like `Str::random` in Laravel.

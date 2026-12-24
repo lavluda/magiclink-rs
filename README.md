@@ -15,7 +15,7 @@ driver, no web framework and no clock: you store a `Link`, and you pass the time
 
 ```toml
 [dependencies]
-magiclink-rs = { git = "https://github.com/lavluda/magiclink-rs", tag = "v0.1.0" }
+magiclink-rs = { git = "https://github.com/lavluda/magiclink-rs", tag = "v0.2.0" }
 ```
 
 ```rust
@@ -46,16 +46,66 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 }
 ```
 
-`Link::with_access_code` protects a link with a code. `Link::check` then gives
-`AccessCodeRequired` until the visitor sends the right one.
+### Count each visit
 
-Count a visit in one statement, so that two requests at the same time cannot both use
-the last visit. Run the action only when it changed a row:
+`Link::check` does not use up a visit. Count it in one statement, and run the action only
+when the statement changed a row. If you read, compare and write in separate steps, two
+requests at the same time can both use a one-time link:
 
 ```sql
 UPDATE magic_links SET num_visits = num_visits + 1
 WHERE id = ? AND (max_visits IS NULL OR num_visits < max_visits)
 ```
+
+### Limit the access code
+
+`Link::with_access_code` protects a link with a code. Who has the URL can try codes until one
+fits, so the attempts for each link must have a limit. The crate stores nothing: you count,
+and `Link::check` refuses more than 5 attempts (`MAX_ATTEMPTS`) without comparing the code.
+
+1. Call `check` without a guess. Go on only after `AccessCodeRequired`.
+2. Add 1 to the attempts of this link, in one statement and before the comparison.
+3. Call `check` with the code and that number.
+4. After `Ok`, delete the count. After `TooManyAttempts`, answer with status 429.
+
+```rust
+use magiclink::{Guess, Link, LinkToken, Refused};
+
+fn enter(link: &Link, token: &LinkToken, code: Option<&str>, now: i64) -> Result<(), Refused> {
+    match (link.check(token, None, now), code) {
+        (Err(Refused::AccessCodeRequired), Some(code)) => {
+            let attempt = count_attempt(&link.id, now);
+            link.check(token, Some(Guess { code, attempt }), now)
+        }
+        (result, _) => result,
+    }
+}
+
+fn count_attempt(link_id: &str, now: i64) -> u32 {
+    todo!("run the SQL below")
+}
+```
+
+`count_attempt` with a window of 300 seconds, for PostgreSQL and SQLite. In MySQL, use
+`ON DUPLICATE KEY UPDATE`, then `SELECT` the number in the same transaction:
+
+```sql
+CREATE TABLE magic_link_attempts (
+    link_id CHAR(36) PRIMARY KEY, attempts INTEGER NOT NULL, ends_at BIGINT NOT NULL
+);
+
+INSERT INTO magic_link_attempts AS old (link_id, attempts, ends_at)
+VALUES (:id, 1, :now + 300)
+ON CONFLICT (link_id) DO UPDATE SET
+    attempts = CASE WHEN old.ends_at <= :now THEN 1 ELSE old.attempts + 1 END,
+    ends_at = CASE WHEN old.ends_at <= :now THEN :now + 300 ELSE old.ends_at END
+RETURNING attempts
+```
+
+Count per link, not per IP address: an attacker can change the address. Use long random
+codes, and take the code from the body of a `POST`, so that it is not in logs.
+
+### Sign your own text
 
 For an action that only Rust must read, sign your own text with `Envelope::seal` and
 read it with `Envelope::open`.
@@ -63,6 +113,7 @@ read it with `Envelope::open`.
 ## Security
 
 - Nothing is parsed before its signature is good. Unsigned actions are refused.
+- One-time links and access codes are safe only when you count as shown above.
 - A missing or empty key, or a key with bad base64, is an error.
 - Tokens come from the random source of the operating system. Signatures, tokens and
   access codes are compared in constant time.
@@ -77,8 +128,14 @@ This crate has had no security audit.
 ## PHP compatibility
 
 A Laravel app with [cesargb/laravel-magiclink](https://github.com/cesargb/laravel-magiclink)
-2.28 and a Rust program can use the same `magic_links` table and `APP_KEY`. Each one opens
-the links of the other. The tests check this with the real package in both directions.
+and a Rust program can use the same `magic_links` table and `APP_KEY`. Each one opens the
+links of the other. The tests check this in both directions with the real package, versions
+**2.28.0** and **2.29.1**. The format of links and signatures is the same in both.
+
+Use 2.29.1 or later in PHP. Older versions have
+[known security faults](https://github.com/cesargb/laravel-magiclink/security/advisories):
+one-time links that work twice, no limit for access codes, and a migration command that
+builds unsafe objects.
 
 | PHP | Rust |
 | --- | --- |
@@ -105,16 +162,26 @@ Differences:
 
 - The time limit is a point in time, not a number of minutes. In PHP, 0 minutes is no limit.
 - The token must match exactly. In PHP, the collation of the database can ignore case.
-- Access codes must be bcrypt, the Laravel default. A code that PHP can never accept (`""`,
-  `"0"`, or with a `|`) is an error, and so is one longer than 72 bytes.
+- Access codes must be bcrypt, the Laravel default. A code that not every PHP version
+  accepts (`""`, `"0"`, or with a `|`) is an error, and so is one longer than 72 bytes.
+- PHP counts the attempts for an access code in its cache. The two programs do not share this
+  count, so a visitor has 5 attempts in each.
 
 Not supported:
 
 - Closures, PHP references, enums and `Serializable` objects in an action
 - Floats in exponent form, such as `1.0E+25`
 - Private properties of a parent class
-- Unsigned actions of version 2.24.2 and older: run `php artisan magiclink:migrate`
 - The cookie that remembers an access code, the routes, the events and the rate limit
+- Unsigned actions of version 2.24.1 and older
+
+Nobody can prove where an unsigned action comes from. Do not sign or convert old links, and
+do not run `php artisan magiclink:migrate` of older versions. Delete the old links and make
+new ones:
+
+```sql
+DELETE FROM magic_links WHERE action LIKE 'O:%' OR action LIKE 'Tzo%'
+```
 
 This is not an official project of the PHP package. It is a port of it, under the same
 MIT license.
@@ -127,5 +194,5 @@ autoload file of any Laravel project that has the package:
 ```sh
 export MAGICLINK_AUTOLOAD=/path/to/vendor/autoload.php
 cargo test -- --ignored
-php tests/php/generate.php > tests/fixtures/php_links.json
+php tests/php/generate.php > tests/fixtures/php_links_<version>.json
 ```
