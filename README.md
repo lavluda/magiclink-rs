@@ -7,16 +7,24 @@
 [![Dependencies](https://deps.rs/repo/github/lavluda/magiclink-rs/status.svg)](https://deps.rs/repo/github/lavluda/magiclink-rs)
 [![Open issues](https://img.shields.io/github/issues/lavluda/magiclink-rs)](https://github.com/lavluda/magiclink-rs/issues)
 
-Magic links for Rust: signed, expiring URLs that log a user in or do another action.
+**Magic links for Rust: signed, expiring URLs that log a user in or do another action.**
+
+[Install](#install) · [Quick start](#quick-start) · [Security](#security) · [PHP compatibility](#php-compatibility) · [Tests](#tests) · [License](#license)
 
 A link has a random token, an optional time limit, an optional number of visits and an
 optional access code. Its action is signed with HMAC-SHA256. The crate has no database
 driver, no web framework and no clock: you store a `Link`, and you pass the time.
 
+## Install
+
 ```toml
 [dependencies]
 magiclink-rs = { git = "https://github.com/lavluda/magiclink-rs", tag = "v0.2.0" }
 ```
+
+Requires Rust 1.88 or later.
+
+## Quick start
 
 ```rust
 use magiclink::{Action, AppKey, Link, LinkToken, Login, Response, UserId};
@@ -184,7 +192,7 @@ DELETE FROM magic_links WHERE action LIKE 'O:%' OR action LIKE 'Tzo%'
 ```
 
 This is not an official project of the PHP package. It is a port of it, under the same
-MIT license.
+MIT license. There is also a [Go version](https://github.com/lavluda/magiclink).
 
 ## Tests
 
@@ -196,3 +204,12 @@ export MAGICLINK_AUTOLOAD=/path/to/vendor/autoload.php
 cargo test -- --ignored
 php tests/php/generate.php > tests/fixtures/php_links_<version>.json
 ```
+
+## Contributing
+
+Bug reports and pull requests are welcome. For a large change, please
+[open an issue](https://github.com/lavluda/magiclink-rs/issues) first. Run `cargo test` before you send a pull request.
+
+## License
+
+[MIT](https://github.com/lavluda/magiclink-rs/blob/main/LICENSE)
