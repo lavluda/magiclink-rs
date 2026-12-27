@@ -65,6 +65,9 @@ UPDATE magic_links SET num_visits = num_visits + 1
 WHERE id = ? AND (max_visits IS NULL OR num_visits < max_visits)
 ```
 
+In MySQL, `num_visits` holds at most 255. For a link without a limit, visit 256 makes this
+statement fail. Ignore that error for such a link, as PHP does.
+
 ### Limit the access code
 
 `Link::with_access_code` protects a link with a code. Who has the URL can try codes until one

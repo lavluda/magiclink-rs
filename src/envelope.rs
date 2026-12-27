@@ -10,10 +10,12 @@ use sha2::Sha256;
 
 use crate::Error;
 
-/// PHP `base64_decode` accepts a key without padding.
+/// PHP `base64_decode` accepts a key without padding and ignores bits after the last byte.
 const ANY_PADDING: GeneralPurpose = GeneralPurpose::new(
     &alphabet::STANDARD,
-    GeneralPurposeConfig::new().with_decode_padding_mode(DecodePaddingMode::Indifferent),
+    GeneralPurposeConfig::new()
+        .with_decode_padding_mode(DecodePaddingMode::Indifferent)
+        .with_decode_allow_trailing_bits(true),
 );
 
 /// The key that signs actions: the `APP_KEY` of a Laravel application, or another long random text.

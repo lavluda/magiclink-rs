@@ -40,9 +40,13 @@ fn keys_must_have_content() {
         assert_eq!(AppKey::parse(invalid).unwrap_err(), Error::InvalidKey);
     }
 
-    // The same bytes, with and without base64 and its padding.
+    // The same bytes, with and without base64 and its padding, and with bits that PHP ignores.
     let sealed = Envelope::seal("a", "b", &AppKey::parse("secret!").unwrap());
-    for same in ["base64:c2VjcmV0IQ==", "base64:c2VjcmV0IQ"] {
+    for same in [
+        "base64:c2VjcmV0IQ==",
+        "base64:c2VjcmV0IQ",
+        "base64:c2VjcmV0IR==",
+    ] {
         assert!(Envelope::open(&sealed, &AppKey::parse(same).unwrap()).is_ok());
     }
 }

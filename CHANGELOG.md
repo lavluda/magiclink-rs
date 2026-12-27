@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- `AppKey::parse` accepts a base64 key with bits after the last byte, as PHP does.
+- The README says what happens at visit 256 of a link without a limit in MySQL.
+
 ## 0.2.0
 
 A security release. It follows the
