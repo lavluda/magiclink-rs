@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+The crate is now named `magiclink`. It was `magiclink-rs` on crates.io. The code did not change.
+
 ## 0.2.1
 
 ### Fixed

@@ -1,4 +1,4 @@
-# magiclink-rs
+# magiclink
 
 [![CI](https://github.com/lavluda/magiclink-rs/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/lavluda/magiclink-rs/actions/workflows/test.yml)
 [![Version](https://img.shields.io/github/v/tag/lavluda/magiclink-rs?label=version&sort=semver)](https://github.com/lavluda/magiclink-rs/tags)
@@ -19,7 +19,7 @@ driver, no web framework and no clock: you store a `Link`, and you pass the time
 
 ```toml
 [dependencies]
-magiclink-rs = "0.2"
+magiclink = "0.2"
 ```
 
 Requires Rust 1.88 or later.
