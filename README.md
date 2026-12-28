@@ -19,7 +19,7 @@ driver, no web framework and no clock: you store a `Link`, and you pass the time
 
 ```toml
 [dependencies]
-magiclink-rs = { git = "https://github.com/lavluda/magiclink-rs", tag = "v0.2.0" }
+magiclink-rs = "0.2"
 ```
 
 Requires Rust 1.88 or later.
